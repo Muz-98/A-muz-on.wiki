@@ -14,7 +14,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
-## **Reviews**
+## `Reviews`
 | Column Name   | Data Type | Details                        |
 |:-------------:|:---------:|:-------------------------------|
 | `product_id`  | integer   | not null, indexed, foreign key |
