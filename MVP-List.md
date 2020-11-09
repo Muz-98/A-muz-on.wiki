@@ -2,7 +2,7 @@
 ## 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-Users can't use certain features without logging in
+* Users can't use certain features without logging in
 ## 3. Product Search
 * Search for products by name or by filter 
 * Searches bring up recommended searches as you type 
