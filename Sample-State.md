@@ -1,4 +1,4 @@
-entities: {
+```entities: {
   users: {
     1: {
       id: 1,
@@ -17,4 +17,38 @@ entities: {
     }
   }
 
+  reviews: {
+    1: {
+      id: 1,
+      user_id: 1,
+      product_id: 1,
+      body: 'This is awesome'
+    },
+    2: {
+      id: 2,
+      user_id: 2,
+      product_id: 1,
+      body: 'Could be better'
+    },
+    3: {
+      id: 3,
+      user_id: 3,
+      product_id: 1,
+      body: 'Sucks'
+    }
+  },
+
+  cart: {
+    1: {
+      id: 1,
+      user_id: 1,
+  },
+
+  product: {
+    1: {
+      id: 1,
+      user_id: ,
+      cart_id: 1,
+    }
+  }
 }
