@@ -11,7 +11,7 @@
 * Add products to cart 
 * See details and images of product 
 * See related products (Add all 3 for …)
-View products by same merchant
+* View products by same merchant
 ## 5. Product Reviews 
 * Signed in users can add reviews and ratings for products
 * Users who have written reviews can edit and delete their reviews
