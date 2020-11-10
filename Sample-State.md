@@ -50,14 +50,17 @@
       user_id: ,
       cart_id: 1,
     }
-  }
+  },
+
   ui: {
     loading: true/false,
     modal: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
   },
+
   session: { 
     currentUserId: 1 
     }
