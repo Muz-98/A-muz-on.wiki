@@ -22,3 +22,22 @@
 | `updated_at`  | datetime  | not null                       |
 - Reviews belong to a `user`
 - Reviews belong to a `product`
+
+## `Cart`
+| Column Name   | Data Type | Details                        |
+|:-------------:|:---------:|:-------------------------------|
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+- Cart belong to a `user`
+- Cart has many `product`
+
+## `Product`
+| Column Name   | Data Type | Details                        |
+|:-------------:|:---------:|:-------------------------------|
+| `cart_id`     | integer   | optional, indexed, foreign key |
+| `user_id`     | integer   | optional, indexed, foreign key |
+| `merchant_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
