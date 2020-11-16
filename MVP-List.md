@@ -18,6 +18,7 @@
 ## 6. Cart
 * Users can add and remove products from their cart 
 * Users can view their cart
+* User can checkout their cart
 ## 7. Production README
  
 
