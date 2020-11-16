@@ -4,7 +4,6 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
-| `token_count`     | integer   | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -17,6 +16,9 @@
 ## `Reviews`
 | Column Name   | Data Type | Details                        |
 |:-------------:|:---------:|:-------------------------------|
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `description` | string    | not null                       |
+| `rating`      | string    | not null                       |
 | `product_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -27,7 +29,6 @@
 | Column Name   | Data Type | Details                        |
 |:-------------:|:---------:|:-------------------------------|
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `product_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 - Cart belong to a `user`
@@ -36,8 +37,16 @@
 ## `Product`
 | Column Name   | Data Type | Details                        |
 |:-------------:|:---------:|:-------------------------------|
-| `cart_id`     | integer   | optional, indexed, foreign key |
-| `user_id`     | integer   | optional, indexed, foreign key |
+| `name`        | string    | not null                       |
+| `description` | string    | not null                       |
 | `merchant_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+## `Product & Cart Joins Table`
+| Column Name   | Data Type | Details                        |
+|:-------------:|:---------:|:-------------------------------|
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `cart_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
