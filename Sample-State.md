@@ -42,13 +42,14 @@
     1: {
       id: 1,
       user_id: 1,
+      products: [1]
   },
 
   product: {
     1: {
       id: 1,
-      user_id: ,
-      cart_id: 1,
+      user_id: 1
+      merchant_id: 1
     }
   },
 
